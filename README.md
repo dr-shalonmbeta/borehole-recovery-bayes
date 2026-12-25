@@ -20,11 +20,13 @@ Synthetic data, true temperature 240 C, noise 0.5 C:
 | 24 | 235.3 | 239.9 | 239.0 to 240.7 |
 | 72 | 237.5 | 239.8 | 239.4 to 240.3 |
 
-Horner extrapolation reads low at early times. The posterior is wide instead of wrong.
+Horner extrapolation reads low at early times. These intervals contain the true value because the synthetic data come from the same line-source model that is fitted.
+
+When the well has a finite radius and holds a column of water, the same method gives intervals that are too narrow and centred too low, and the fit can still look good. See [When a good fit gives the wrong temperature](https://doi.org/10.6084/m9.figshare.35493043).
 
 ## Limits
 
-Purely conductive recovery, known noise level, and a constant heat-extraction rate during circulation. Wells with internal flow need a different model.
+Purely conductive recovery, known noise level, and a constant heat-extraction rate during circulation. The intervals do not account for error in the model itself. Wells with internal flow need a different model.
 
 ## Install and run
 
